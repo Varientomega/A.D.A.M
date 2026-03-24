@@ -1,0 +1,3 @@
+[submodule "projects/llm-orchestrator"]
+	path = projects/llm-orchestrator
+	url = https://github.com/Varientomega/llm-orchestrator-main.git
